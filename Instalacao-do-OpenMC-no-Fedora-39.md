@@ -28,5 +28,6 @@ Clonar...
 `git checkout master`
 
 Utilizando o `hdf5-openmpi-devel`, é necessário habilitar no `ccmake ..` o uso do MPI.
-Selecionar a variável `OPENMC_USE_MPI` para `ON`
-Selecionar a variável `OPENMC_ENABLE_PROFILE` para `ON` caso haja interesse em usar o `gconv` para estudar o perfil do código.
+
+- Selecionar a variável `OPENMC_USE_MPI` para `ON`
+- Selecionar a variável `OPENMC_ENABLE_PROFILE` para `ON` caso haja interesse em usar o `gconv` para estudar o perfil do código.
