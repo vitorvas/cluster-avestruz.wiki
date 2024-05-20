@@ -1,4 +1,4 @@
-# Instalaćão do `openMC` no Fedora 39
+# Instalacão do `openMC` no Fedora 39
 
 Esta instalacão não envolve os opcionais como, por exemplo, o [DAGMC](https://svalinn.github.io/DAGMC/index.html). 
 Oportunamente este documento será atualizado para instalaćão completa.
@@ -31,3 +31,13 @@ Utilizando o `hdf5-openmpi-devel`, é necessário habilitar no `ccmake ..` o uso
 
 - Selecionar a variável `OPENMC_USE_MPI` para `ON`
 - Selecionar a variável `OPENMC_ENABLE_PROFILE` para `ON` caso haja interesse em usar o `gconv` para estudar o perfil do código.
+
+## Python API
+
+A API para Python não é instalada automaticamente quando o `openmc` é instalado do código-fonte.
+A instalacão é simples. A partir do diretório raiz do repositório do openmc, ou seja, do local onde o git clonou 
+o openmc, basta executar o seguinte comando:
+
+`python -m pip install .`
+
+
